@@ -1,0 +1,15 @@
+{
+  "name": "Japan 2026 Memories",
+  "short_name": "Japan 2026",
+  "description": "Rodinná vzpomínka na cestu Japonskem.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eee8db",
+  "theme_color": "#17211d",
+  "lang": "cs",
+  "orientation": "any",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

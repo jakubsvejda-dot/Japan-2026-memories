@@ -1,0 +1,577 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "source": "Polarsteps Japan export trip/japan_27049769",
+    "transformation": "Japan-only recorded Steps ordered by timestamp; international flight shown separately from ground journey"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "ground-route",
+        "title": "Cesta Japonskem"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.39023,
+            35.76887
+          ],
+          [
+            139.70162,
+            35.68353
+          ],
+          [
+            139.79025,
+            35.64877
+          ],
+          [
+            139.69906,
+            35.66071
+          ],
+          [
+            138.79998,
+            35.49942
+          ],
+          [
+            135.76292411047262,
+            35.000749910012594
+          ],
+          [
+            135.76023,
+            35.01076
+          ],
+          [
+            135.67785,
+            35.01366
+          ],
+          [
+            135.67737,
+            35.01126
+          ],
+          [
+            135.79855,
+            35.05486
+          ],
+          [
+            135.7842708560833,
+            34.970116577371435
+          ],
+          [
+            135.50371329397927,
+            34.66946337739185
+          ],
+          [
+            135.84452089945768,
+            34.68571605374025
+          ],
+          [
+            135.50462508440546,
+            34.66902746396494
+          ],
+          [
+            135.48228763203647,
+            34.58127582773826
+          ],
+          [
+            135.49697024998983,
+            34.703571489815936
+          ],
+          [
+            135.50067813229586,
+            34.66895337103141
+          ],
+          [
+            132.32127291438536,
+            34.29474957381327
+          ],
+          [
+            132.3283221486748,
+            34.283184654457784
+          ],
+          [
+            133.99914165870717,
+            34.445218915759035
+          ],
+          [
+            133.98597751332912,
+            34.45001261305232
+          ],
+          [
+            134.69280164682232,
+            34.83559642393268
+          ],
+          [
+            134.6898360324749,
+            34.83871964661238
+          ],
+          [
+            139.78385563732667,
+            35.64370043096811
+          ],
+          [
+            139.796476263076,
+            35.71442249147456
+          ],
+          [
+            139.70959430990587,
+            35.67182823392295
+          ],
+          [
+            139.79708839588943,
+            35.711716606063156
+          ],
+          [
+            139.7691151364079,
+            35.54895081286143
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "flight",
+        "title": "Praha → Dubaj → Narita"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            14.264808058050546,
+            50.10860589319828
+          ],
+          [
+            55.355395991289946,
+            25.251949803621788
+          ],
+          [
+            140.39023,
+            35.76887
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Narita",
+        "date": "2026-07-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.39023,
+          35.76887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Meiji Jingu",
+        "date": "2026-07-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.70162,
+          35.68353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "TeamLabs",
+        "date": "2026-07-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.79025,
+          35.64877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Shibuya",
+        "date": "2026-07-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.69906,
+          35.66071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Mt. Fuji trip",
+        "date": "2026-07-23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.79998,
+          35.49942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Kyoto",
+        "date": "2026-07-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.76292411047262,
+          35.000749910012594
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Kyoto Tea Ceremony",
+        "date": "2026-07-25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.76023,
+          35.01076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Kyoto bamboo grove",
+        "date": "2026-07-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.67785,
+          35.01366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Kyoto-shi opicky",
+        "date": "2026-07-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.67737,
+          35.01126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Samurai & Kendo experience",
+        "date": "2026-07-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.79855,
+          35.05486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Fushimi Inari",
+        "date": "2026-07-27"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7842708560833,
+          34.970116577371435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Osaka Dotonbori",
+        "date": "2026-07-27"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.50371329397927,
+          34.66946337739185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Nara",
+        "date": "2026-07-28"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.84452089945768,
+          34.68571605374025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Osaka-shi night walk",
+        "date": "2026-07-28"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.50462508440546,
+          34.66902746396494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Sakai Baba Hamono",
+        "date": "2026-07-29"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.48228763203647,
+          34.58127582773826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Osaka shopping",
+        "date": "2026-07-29"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.49697024998983,
+          34.703571489815936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Osaka at night",
+        "date": "2026-07-29"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.50067813229586,
+          34.66895337103141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Miyajima / Hatsukaichi",
+        "date": "2026-07-30"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.32127291438536,
+          34.29474957381327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Hatsukaichi, trip to Mt. Misen",
+        "date": "2026-07-31"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.3283221486748,
+          34.283184654457784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Naoshima",
+        "date": "2026-08-01"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.99914165870717,
+          34.445218915759035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Naoshima - Chichu Art Museum",
+        "date": "2026-08-02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.98597751332912,
+          34.45001261305232
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Himeji castle",
+        "date": "2026-08-03"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.69280164682232,
+          34.83559642393268
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Himeji - Koko-en garden",
+        "date": "2026-08-03"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.6898360324749,
+          34.83871964661238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Toyosu market - tuna auction",
+        "date": "2026-08-04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.78385563732667,
+          35.64370043096811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Tokyo - lunch at Sushi Edomaru Asakusa",
+        "date": "2026-08-04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.796476263076,
+          35.71442249147456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Shibuya - Brandy Melville shop",
+        "date": "2026-08-04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.70959430990587,
+          35.67182823392295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Taito Asakusa wagyu dinner",
+        "date": "2026-08-04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.79708839588943,
+          35.711716606063156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "place",
+        "title": "Tokyo - final goodbye",
+        "date": "2026-08-04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7691151364079,
+          35.54895081286143
+        ]
+      }
+    }
+  ]
+}

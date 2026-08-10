@@ -1,0 +1,76 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "source": "Confirmed journey legs from the memory source of truth and recorded Polarsteps anchors",
+    "accuracy": "schematic; not a railway alignment"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "rail",
+        "title": "Tokio → Kjóto · 24. 7.",
+        "accuracy": "schematic between recorded Polarsteps anchors"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.69906,
+            35.66071
+          ],
+          [
+            135.76292411047262,
+            35.000749910012594
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "rail",
+        "title": "Ósaka → Mijadžima · 30. 7.",
+        "accuracy": "schematic between recorded Polarsteps anchors"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.50067813229586,
+            34.66895337103141
+          ],
+          [
+            132.32127291438536,
+            34.29474957381327
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "rail",
+        "title": "Naošima → Himedži → Tokio · 3. 8.",
+        "accuracy": "schematic between recorded Polarsteps anchors"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            133.98597751332912,
+            34.45001261305232
+          ],
+          [
+            134.69280164682232,
+            34.83559642393268
+          ],
+          [
+            139.796476263076,
+            35.71442249147456
+          ]
+        ]
+      }
+    }
+  ]
+}
