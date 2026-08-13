@@ -20,7 +20,7 @@ const photos = {
 };
 
 function Photo({ src, alt, caption, wide = false }: { src: string; alt: string; caption?: string; wide?: boolean }) {
-  return <figure className={wide ? styles.widePhoto : styles.photo}><img src={src} alt={alt} loading="lazy" />{caption && <figcaption>{caption}</figcaption>}</figure>;
+  return <figure className={wide ? styles.widePhoto : styles.photo}><img src={`${src}?v=2`} alt={alt} loading="lazy" />{caption && <figcaption>{caption}</figcaption>}</figure>;
 }
 
 function Switcher({ active, onChange, bottom = false }: { active: Variant; onChange: (v: Variant) => void; bottom?: boolean }) {
