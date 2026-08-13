@@ -1,5 +1,15 @@
 # Japan 2026 Memories
 
+## 27 July editorial experiment
+
+Open `/editorial-july27` to compare three mobile-first treatments of the same day:
+
+- **A — Storyboard:** scene-led digital memoir with conversational rhythm and a distinct place-story deepening.
+- **B — Photo essay:** a faster, more visual sequence with short fragments and photographic momentum.
+- **C — Travelogue:** continuous, book-like personal prose with photographs as pauses.
+
+Run locally with `pnpm dev`. The experiment uses only supplied photographs, includes no map implementation, and is intentionally isolated from the navigation and visual language of the earlier prototype.
+
 First working vertical slice of a personal PWA conceived as an interactive travel memoir rather than a trip planner.
 
 The prototype contains:
