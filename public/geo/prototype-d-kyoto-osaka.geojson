@@ -1,0 +1,10 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "description": "Orientation only; reliable endpoints, not a claimed rail GPS track"
+  },
+  "features": [
+    { "type": "Feature", "properties": { "kind": "place", "title": "Kyoto" }, "geometry": { "type": "Point", "coordinates": [135.7681, 34.9858] } },
+    { "type": "Feature", "properties": { "kind": "place", "title": "Osaka" }, "geometry": { "type": "Point", "coordinates": [135.5037, 34.6695] } }
+  ]
+}

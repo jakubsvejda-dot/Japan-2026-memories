@@ -10,6 +10,10 @@ Open `/editorial-july27` to compare three mobile-first treatments of the same da
 
 Run locally with `pnpm dev`. The experiment uses only supplied photographs, includes no map implementation, and is intentionally isolated from the navigation and visual language of the earlier prototype.
 
+## Editorial Prototype D
+
+Open `/editorial-d` for the prose-forward mobile reading experiment spanning the end of 26 July, the full 27 July story and the beginning of 28 July. It includes fullscreen photographs, optional Fushimi/Osaka/Dotonbori depth, real Leaflet/OpenStreetMap experiences and scroll-position-safe detours. See `PROTOTYPE_D_NOTES.md` for scope and map limitations.
+
 First working vertical slice of a personal PWA conceived as an interactive travel memoir rather than a trip planner.
 
 The prototype contains:

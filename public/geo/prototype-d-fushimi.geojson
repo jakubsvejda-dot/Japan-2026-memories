@@ -1,0 +1,32 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "source": "Polarsteps Japan export, 27 July 2026",
+    "description": "Recorded Fushimi Inari segment; no unrecorded detour has been reconstructed"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "kind": "recorded-walk", "title": "Zaznamenaná část našeho výstupu" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [135.76806989455486, 34.989308456391456],
+          [135.76974661594738, 34.98409063783077],
+          [135.76912756998811, 34.96847295868701],
+          [135.77479366753795, 34.96694926642731],
+          [135.7787387066164, 34.9701426546856],
+          [135.7842708560833, 34.970116577371435],
+          [135.77891116542324, 34.9700826003012],
+          [135.77230834, 34.9672966],
+          [135.771027078697, 34.967717062942555]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "place", "title": "Fushimi Inari" },
+      "geometry": { "type": "Point", "coordinates": [135.7726717, 34.9671402] }
+    }
+  ]
+}
