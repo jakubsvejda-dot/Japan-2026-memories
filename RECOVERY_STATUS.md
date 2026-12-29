@@ -48,3 +48,12 @@ Opravy:
 - Git přes terminál nemá přístup k DNS GitHubu. Nic nebylo pushnuto ani nasazeno. Online stav GitHubu byl ověřen přes prohlížeč a metadata publikace přes Sites.
 
 Na počítači nebyl Node na běžném PATH; pro kontroly byl použit dostupný Node 24.24.0 z runtime Codexu. Projekt uvádí Node 22.13+ a pnpm. Na běžném vývojovém prostředí lze použít `pnpm dev`, `pnpm build` a `pnpm test` podle README. Před publikací zbývá vyzkoušet interakce v prohlížeči, vygenerovat typy Cloudflare a synchronizovat ověřenou větev s cílovým repozitářem a hostingem.
+
+## Pokus o publikaci (29. prosince 2026)
+
+- Ověřen stávající veřejný Site a vlastnictví; publikační cíl se nemění.
+- Získán přístup ke zdrojovému repozitáři hostingu a spuštěn standardní otevírací postup. Připojení selhalo před zápisem do vzdáleného repozitáře: terminál nedokáže přeložit `git.chatgpt-team.site`.
+- Připraven lokální archiv `outputs/japan-memories-site.tar.gz` z aktuálního sestavení. Je to příprava, nikoli nová publikovaná verze.
+- Aktuální commit oprav: `381bcfe2bc49c90d6229f8828b56b70112c040dd`. Dokumentace tohoto pokusu se přidává následným commitem.
+- Po povolení síťového přístupu obnovit krátkodobé přihlašovací údaje Sites, spustit otevření zdrojů přes site-workflow, zkontrolovat případné vzdálené změny a připravit aktuální sestavení. Následně synchronizovat zdroje, uložit novou verzi a nasadit ji ke stávajícímu veřejnému publiku. Použít stejný `project_id`.
+- Po nasazení otevřít `/editorial-d#july-27` a ověřit prohlížeč fotografií, detaily míst, návrat do příběhu a celoobrazovkové mapy. Původní appka průvodce zůstává mimo tento postup.
