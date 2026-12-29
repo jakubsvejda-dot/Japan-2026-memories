@@ -231,7 +231,7 @@ export function MemoirMap({
               label.textContent = String(feature.properties?.title ?? "");
               marker.append(dot, label);
               new maplibre.Marker({ element: marker, anchor: "left" })
-                .setLngLat(feature.geometry.coordinates)
+                .setLngLat([feature.geometry.coordinates[0], feature.geometry.coordinates[1]])
                 .addTo(map);
             });
 
